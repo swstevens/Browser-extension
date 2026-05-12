@@ -2,21 +2,30 @@
   "manifest_version": 2,
   "name": "AI Image Detector",
   "version": "1.0.0",
-  "description": "Right-click any image to check if it's real or AI-generated.",
+  "description": "Right-click any image to check if it's AI-generated — runs entirely on your device.",
 
   "permissions": [
     "contextMenus",
     "notifications",
-    "http://localhost:5000/*"
+    "storage"
   ],
 
   "background": {
-    "scripts": ["background.js"],
-    "persistent": false
+    "page": "background.html",
+    "persistent": true
   },
 
   "icons": {
     "48": "icons/icon48.png",
     "96": "icons/icon96.png"
+  },
+
+  "content_security_policy": "script-src 'self' 'unsafe-eval' 'wasm-unsafe-eval'; object-src 'self'",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ai-image-detector@local",
+      "strict_min_version": "109.0"
+    }
   }
 }

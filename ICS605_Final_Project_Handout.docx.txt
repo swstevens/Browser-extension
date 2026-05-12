@@ -1,0 +1,95 @@
+﻿ICS 605 Applied AI
+Final Project Guideline
+Presentation: Thursday, May 14, 12:00–2:00 PM HST
+Your final project should demonstrate a complete applied AI workflow: a clearly defined problem, a working system, meaningful evaluation, and a polished live demo.
+	
+
+Final Deliverables
+Deliverable
+	Weight
+	Due
+	Final Presentation
+	35%
+	Thu 5/14, 12:00–2:00pm HST
+	Demo
+	30%
+	Thu 5/14, during presentation
+	Final Report
+	40%
+	Thu 5/14, 11:55pm HST
+	
+
+1. Presentation
+You will give a short, polished presentation of your project during the final class session.
+* Format: about 7–8 minutes to present, followed by 1–2 minutes of Q&A.
+* Slides are required.
+* Your presentation should cover: problem, data, method, results, demo, and takeaways.
+Presentation grading
+Category
+	Points
+	Clarity and organization
+	9
+	Problem and motivation
+	5
+	Technical explanation
+	9
+	Results and analysis
+	7
+	Delivery and visuals
+	5
+	
+
+What makes a strong presentation: clear structure, visual evidence, honest discussion of both strengths and weaknesses, and a direct connection between your method and your results.
+2. Demo
+A working demo is required and will be graded separately from your presentation.
+* Acceptable demo formats include a Jupyter notebook, Python script / CLI, Streamlit app, Gradio app, or another runnable interface approved by the instructor.
+* Your demo must take input and produce output in a way the audience can follow.
+* You must show at least one success case and at least one limitation, failure case, or edge case.
+* You should plan for a live demo, but a pre-recorded backup is recommended as a fallback in case something goes wrong during the live demo.
+Demo grading
+Category
+	Points
+	Functionality
+	11
+	Clarity of demo flow
+	6
+	Relevance to project goals
+	5
+	Success case shown clearly
+	4
+	Failure case / limitation shown clearly
+	4
+	3. Final report
+The report should serve as a concise technical record of what you built and your learnings.
+* Format: 4–6 pages, PDF, with conference-style (CVPR, author kit: https://github.com/cvpr-org/author-kit/releases) writing preferred.
+* DOCX and LATEX formats are available. We recommend LATEX; download and import to https://www.overleaf.com/ for editing.
+* Figures and tables are encouraged.
+* Suggested structure: Introduction; Related work / background; Data; Method; Experiments and results; Conclusion.
+Report grading
+Category
+	Points
+	Problem framing and motivation
+	7
+	Data and method description
+	9
+	Experiments and analysis
+	11
+	Clarity, writing, and organization
+	7
+	Conclusion and limitations
+	6
+	4. Deliverable Submission
+Submit your deliverables in a clean, understandable form.
+* Include the report in PDF format.
+* Include the PowerPoint slide deck (.pptx or .pdf are both ok).
+* Include source code, run instructions, a dependency list, and a GitHub link if applicable.
+* Your grader should be able to tell where the model is defined, where training and evaluation happen, and how to launch the demo.
+* If you used external repositories, pretrained checkpoints, starter code, or AI coding tools, cite them clearly.
+5. What makes a good project
+A strong project solves a real and specific problem, uses course-relevant methods, includes real evaluation, and has a clear live demo.
+* Good projects usually include: a clearly scoped task, evidence-based evaluation, useful visualizations, and an honest discussion of limitations.
+* Weak projects usually just run a pretrained model with little thought, have no meaningful evaluation, or rely on a demo that does not actually work.
+* Aim to build something you would feel comfortable showing in a portfolio, interview, research lab, or product prototype.
+
+
+Bottom line: the final project is not just about training a model — it is about showing what you built, why it matters, how well it works, and where it fails.
